@@ -1,0 +1,23 @@
+OCTYPE htm<!Dl>
+<html>
+<head>
+    <title>Image Zoom</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Image Zoom</h1>
+
+    <div class="image-box">
+        <img id="photo"
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXXgOQalCHRJ4elpZmbXM4ldFE43R_fKXsOl603zt74A&s=10"
+        alt="Sample Image">
+    </div>
+
+    <button onclick="zoomIn()">Zoom In +</button>
+    <button onclick="zoomOut()">Zoom Out -</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
